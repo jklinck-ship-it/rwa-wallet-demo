@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap');
+@import 'tailwindcss';
+
+:root {
+  --bg: #faf6f0;
+  --bg-2: #f3ece0;
+  --surface: #fffdf9;
+  --border: #ece3d3;
+  --border-strong: #ddd0ba;
+  --text: #2b2420;
+  --text-muted: #8a7f72;
+  --gold: #b5821e;
+  --gold-deep: #6e4a1e;
+  --maple: #b5482f;
+  --maple-soft: #c96a52;
+  --orbit: #e2d6bf;
+  --glow: #f6ecd3;
+}
+
+[data-theme='dark'] {
+  --bg: #181410;
+  --bg-2: #211b14;
+  --surface: #261f17;
+  --border: #38302594;
+  --border-strong: #4a4031;
+  --text: #f3ede4;
+  --text-muted: #b3a695;
+  --gold: #e6b85a;
+  --gold-deep: #f0d49a;
+  --maple: #d96b50;
+  --maple-soft: #e08a72;
+  --orbit: #463c2e;
+  --glow: #2e2519;
+}
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Figtree', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.6s ease, color 0.6s ease;
+}
+
+.font-display { font-family: 'Fraunces', Georgia, serif; }
